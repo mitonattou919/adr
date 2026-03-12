@@ -333,7 +333,7 @@ jobs:
 
 - [X API v2: User Tweet Timeline](https://developer.x.com/en/docs/x-api/tweets/timelines/api-reference/get-users-id-tweets)
 - [tweepy: Client (Twitter API v2)](https://docs.tweepy.org/en/stable/client.html)
-- [Microsoft Graph API: Viva Engage コミュニティ メッセージの作成](https://learn.microsoft.com/ja-jp/graph/api/community-post-messages)
+- [Microsoft Graph API: Viva Engage コミュニティ概要](https://learn.microsoft.com/ja-jp/graph/api/resources/engagement-api-overview) ※メッセージ投稿エンドポイントは2026年3月時点で未実装（機能追加リクエスト中）
 - [Azure AD: クライアント資格情報フロー](https://learn.microsoft.com/ja-jp/entra/identity-platform/v2-oauth2-client-creds-grant-flow)
 - [GitHub Actions: actions/cache](https://github.com/actions/cache)
 - [OpenAI API: Chat Completions](https://platform.openai.com/docs/api-reference/chat)
